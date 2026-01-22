@@ -1,0 +1,44 @@
+# Environment variables (all .env files)
+*.env
+**/*.env
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Vendor
+/vendor/
+
+# Go modules
+/go.sum
+/go.mod
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build folders
+bin/
+dist/
+
+# Node modules (if any frontend)
+node_modules/
